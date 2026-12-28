@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello! Xin Chào! 你好！
 
 <!--
 **tgljnh/tgljnh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
