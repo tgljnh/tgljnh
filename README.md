@@ -1,4 +1,6 @@
-## Hello! Xin Chào! 你好！
+## ABOUT ME
+
+### Hello! Xin Chào! 你好！
 
 My name is Gia, I'm currently:
 - An Informatics major @ UW Seattle
