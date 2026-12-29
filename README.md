@@ -1,5 +1,3 @@
-## ABOUT ME
-
 <img width="832" height="324" alt="image" src="https://github.com/user-attachments/assets/738f2feb-3ed1-4ed3-9746-470eb846707f" />
 
 ### Hello! Xin Chào! 你好！
