@@ -4,7 +4,7 @@
 
 My name is Gia, I'm currently:
 - An *Informatics* major @ UW Seattle
-- Curious about everything: data
+- Curious about everything: data & design
 
 <!--
 **tgljnh/tgljnh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
