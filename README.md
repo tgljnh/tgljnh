@@ -1,10 +1,10 @@
 ![image](https://github.com/tgljnh/tgljnh/blob/main/GitHub%20Cover.jpg?raw=true)
 
-### Hello! Xin Chào! 你好！
+### Hello! Xin Chào!
 
 My name is Gia, I'm currently:
 - An *Informatics* major @ UW Seattle
-- Curious about everything: data & design
+- Curious about everything: data
 
 <!--
 **tgljnh/tgljnh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
