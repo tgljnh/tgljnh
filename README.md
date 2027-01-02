@@ -1,4 +1,4 @@
-[!image](https://github.com/tgljnh/tgljnh/blob/main/GitHub-Cover.jpg?raw=true)
+![image](https://github.com/tgljnh/tgljnh/blob/main/GitHub-Cover.jpg?raw=true)
 
 ### Hello! Xin Chào!
 
