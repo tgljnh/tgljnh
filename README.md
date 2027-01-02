@@ -1,4 +1,4 @@
-<img width="832" height="324" alt="image" src="https://github.com/user-attachments/assets/34c6f209-26c1-40df-a8fd-3aba0100ff86" />
+![image](https://github.com/tgljnh/tgljnh/blob/main/GitHub-Cover.jpg?raw=true)
 
 ### Hello! Xin Chào!
 
